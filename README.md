@@ -1,8 +1,12 @@
 # Hi, I'm Anuj Patel
 
-I'm a freelance AI engineer and developer advocate. I build voice agents with LiveKit in Hindi and English, AI automations, RAG pipelines and AI agents.
+![Anuj Patel, AI Engineer and Developer Advocate. Voice agents and AI automation.](./voice-automation.png)
 
-You get a working prototype in 2–3 days, then I take it to production. **I'm taking on freelance and contract work now, with teams anywhere in the world.**
+I'm an AI engineer and developer advocate. I build voice agents, automate repetitive work and help teams find answers in their own documents.
+
+I built **Vani**, a Hindi-English voice tutor, with LiveKit and Sarvam AI. I also built an internal knowledge assistant that cites its sources. I'm open to freelance, contract and remote work worldwide.
+
+[Voice agents](https://www.byanujpatel.online/voice-ai-agents/) · [AI automation and RAG](https://www.byanujpatel.online/ai-automation/) · [AI agents and web apps](https://www.byanujpatel.online/ai-mvp-development/)
 
 [What you can hire me for](https://www.byanujpatel.online/freelance-ai-engineer/) · [Book a free 15-minute call](https://cal.com/anuj-patel-xhrcwq/intro-call)
 
@@ -23,7 +27,7 @@ You get a working prototype in 2–3 days, then I take it to production. **I'm t
 
 LiveKit · Sarvam AI · Python · FastAPI · LangGraph · Agno · pgvector · Groq · Gemini · OpenAI · React · Next.js · TypeScript · Docker · AWS
 
-I also take on work with n8n, Make, Vapi, Retell AI, Twilio and ElevenLabs.
+I also take on n8n and Make workflows, phone agents, on-premises AI, on-device inference and LLM fine-tuning.
 
 ### Say hi
 
